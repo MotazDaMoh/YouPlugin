@@ -1,0 +1,64 @@
+{
+  "name": "@distube/youtubei",
+  "version": "1.0.0",
+  "description": "High-performance, production-ready DisTube ExtractorPlugin powered by youtubei.js (InnerTube) with a strict Hybrid Client Strategy (WEB for search/metadata, TV_EMBEDDED/ANDROID for streaming) to bypass bot detection and PoToken restrictions.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --target node24",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint 'src/**/*.ts' 'types/**/*.ts'",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "distube",
+    "distube-plugin",
+    "youtube",
+    "youtubei",
+    "innertube",
+    "extractor",
+    "discord",
+    "music",
+    "bot",
+    "hybrid-client",
+    "potoken",
+    "tv-embedded"
+  ],
+  "author": "MotazDaMoh",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.18.0"
+  },
+  "dependencies": {
+    "undici": "^6.21.0",
+    "youtubei.js": "^13.4.0"
+  },
+  "peerDependencies": {
+    "distube": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "discord.js": "^14.16.0",
+    "distube": "^5.0.0",
+    "eslint": "^9.10.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  }
+}

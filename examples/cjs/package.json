@@ -1,0 +1,14 @@
+{
+  "name": "youplugin-example-cjs",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.cjs"
+  },
+  "dependencies": {
+    "@distube/youtubei": "file:../..",
+    "@discordjs/opus": "^0.9.0",
+    "discord.js": "^14.16.0",
+    "distube": "^5.0.0"
+  }
+}
